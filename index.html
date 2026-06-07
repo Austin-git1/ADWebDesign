@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADWebDesign — Local Web Design in Adrian, Michigan</title>
+  <meta name="description" content="Professional, affordable web design for local businesses in Adrian, Michigan and Lenawee County. Fast delivery, mobile-first, built to grow." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ── Intro Overlay ──────────────────────────────────────────── -->
+<div id="intro">
+  <canvas id="intro-canvas"></canvas>
+  <div class="intro-text">
+    <p class="intro-welcome">Welcome to</p>
+    <h1 class="intro-title">ADWebDesign</h1>
+    <p class="intro-sub">Web Design &nbsp;·&nbsp; Adrian, Michigan</p>
+  </div>
+</div>
+
+<!-- ── Nav ───────────────────────────────────────────────────── -->
+<nav id="main-nav">
+  <a class="nav-brand" href="index.html">ADWebDesign</a>
+  <ul class="nav-links">
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" aria-current="page" onclick="closeMobile()">Home</a>
+  <a href="portfolio.html" onclick="closeMobile()">Portfolio</a>
+  <a href="pricing.html" onclick="closeMobile()">Pricing</a>
+  <a href="contact.html" onclick="closeMobile()">Contact</a>
+</div>
+
+<main>
+
+  <!-- ── Hero ──────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-bg-glow"></div>
+    <div class="hero-bg-glow2"></div>
+
+    <p class="hero-eyebrow" id="hero-eyebrow">Adrian, Michigan &nbsp;·&nbsp; Web Design</p>
+
+    <h1 class="hero-title" id="hero-title">
+      Websites That <em>Work</em><br />For Your Business.
+    </h1>
+
+    <p class="hero-sub" id="hero-sub">
+      Local web design for Adrian, Michigan and surrounding areas —
+      affordable, fast, and built to help your business grow.
+    </p>
+
+    <div class="hero-cta" id="hero-cta">
+      <a class="btn btn-filled" href="portfolio.html">See My Work</a>
+      <a class="btn" href="contact.html">Get A Quote</a>
+    </div>
+
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- ── Marquee ────────────────────────────────────────────── -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-inner">
+      <span>WEB DESIGN</span><span class="dot">·</span>
+      <span>ADRIAN MICHIGAN</span><span class="dot">·</span>
+      <span>LOCAL BUSINESSES</span><span class="dot">·</span>
+      <span>AFFORDABLE</span><span class="dot">·</span>
+      <span>PROFESSIONAL</span><span class="dot">·</span>
+      <span>ADWEBDESIGN</span><span class="dot">·</span>
+      <span>MOBILE FIRST</span><span class="dot">·</span>
+      <span>FAST DELIVERY</span><span class="dot">·</span>
+      <span>WEB DESIGN</span><span class="dot">·</span>
+      <span>ADRIAN MICHIGAN</span><span class="dot">·</span>
+      <span>LOCAL BUSINESSES</span><span class="dot">·</span>
+      <span>AFFORDABLE</span><span class="dot">·</span>
+      <span>PROFESSIONAL</span><span class="dot">·</span>
+      <span>ADWEBDESIGN</span><span class="dot">·</span>
+      <span>MOBILE FIRST</span><span class="dot">·</span>
+      <span>FAST DELIVERY</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ── Services ───────────────────────────────────────────── -->
+  <section class="services-strip">
+    <div class="service-item reveal">
+      <div class="service-number">01</div>
+      <div class="service-title">Fast Delivery</div>
+      <p class="service-body">Most projects delivered in 5–14 days. No waiting months while your competitors take your customers.</p>
+    </div>
+    <div class="service-item reveal reveal-delay-1">
+      <div class="service-number">02</div>
+      <div class="service-title">Mobile First</div>
+      <p class="service-body">Every site I build looks great on phones. Over 60% of customers browse on mobile — your site should be ready.</p>
+    </div>
+    <div class="service-item reveal reveal-delay-2">
+      <div class="service-number">03</div>
+      <div class="service-title">Local & Personal</div>
+      <p class="service-body">I'm right here in Adrian, MI. Direct communication, real results — no corporate runaround.</p>
+    </div>
+  </section>
+
+  <!-- ── Featured Work ──────────────────────────────────────── -->
+  <section class="featured-section">
+    <div class="featured-inner">
+      <div class="featured-mockup reveal from-left">
+        <div class="featured-live-tag">Live Site</div>
+        <div class="featured-mockup-inner">
+          <div class="featured-mockup-name">Luscious Dessertz LLC</div>
+          <div class="featured-mockup-loc">Adrian, Michigan</div>
+        </div>
+      </div>
+      <div class="featured-text reveal from-right">
+        <p class="section-label">Featured Work</p>
+        <h2 class="section-heading" style="color:var(--cream);">Luscious<br /><em>Dessertz</em></h2>
+        <p class="featured-desc">A cinematic, editorial 4-page website for a handcrafted dessert boutique in Adrian, MI — built with custom animations, a photo gallery, and a full contact section.</p>
+        <div class="feat-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Responsive</span>
+        </div>
+        <a class="btn" href="https://austin-git1.github.io/luscious-dessertz" target="_blank" rel="noopener">
+          View Live Site &nbsp;&rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA Band ───────────────────────────────────────────── -->
+  <div class="cta-band">
+    <p class="cta-band-text">Ready to <em>launch</em>?<br />Let's build your site.</p>
+    <a class="btn btn-dark" href="contact.html">Get A Quote</a>
+  </div>
+
+</main>
+
+<!-- ── Footer ─────────────────────────────────────────────────── -->
+<footer>
+  <p class="footer-copy">© 2026 ADWebDesign &nbsp;·&nbsp; Adrian, Michigan &nbsp;·&nbsp; Built with passion</p>
+  <a class="nav-brand" href="index.html" style="font-size:1rem;opacity:0.5;">ADWebDesign</a>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

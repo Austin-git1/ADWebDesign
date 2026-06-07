@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — ADWebDesign</title>
+  <meta name="description" content="Affordable web design packages for local businesses in Adrian, Michigan. Starter $300 · Professional $600." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav id="main-nav" class="scrolled">
+  <a class="nav-brand" href="index.html">ADWebDesign</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" onclick="closeMobile()">Home</a>
+  <a href="portfolio.html" onclick="closeMobile()">Portfolio</a>
+  <a href="pricing.html" aria-current="page" onclick="closeMobile()">Pricing</a>
+  <a href="contact.html" onclick="closeMobile()">Contact</a>
+</div>
+
+<main>
+
+  <div class="page-header">
+    <p class="section-label reveal">Packages</p>
+    <h1 class="section-heading reveal reveal-delay-1">Simple, honest<br /><em>pricing.</em></h1>
+  </div>
+
+  <section class="pricing-section">
+    <div class="pricing-grid">
+
+      <!-- ── Starter ─────────────────────────────────────────── -->
+      <div class="pricing-card reveal from-left">
+        <p class="pricing-tier">Starter</p>
+        <div class="pricing-price"><sup>$</sup>300</div>
+        <p class="pricing-tagline">Everything you need to get online fast.</p>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li>Up to 3 pages</li>
+          <li>Mobile responsive design</li>
+          <li>Contact information &amp; map</li>
+          <li>Basic scroll animations</li>
+          <li>Social media links</li>
+          <li>Delivered in 5–7 days</li>
+          <li>1 round of revisions</li>
+        </ul>
+        <div class="pricing-cta">
+          <a class="btn" href="contact.html" style="width:100%;text-align:center;">Get Started</a>
+        </div>
+      </div>
+
+      <!-- ── Professional ────────────────────────────────────── -->
+      <div class="pricing-card recommended reveal from-right">
+        <div class="rec-badge">Most Popular</div>
+        <p class="pricing-tier">Professional</p>
+        <div class="pricing-price"><sup>$</sup>600</div>
+        <p class="pricing-tagline">A full website that makes your business stand out.</p>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li>Up to 6 pages</li>
+          <li>Advanced animations &amp; interactions</li>
+          <li>Gallery or portfolio section</li>
+          <li>Google Maps embed</li>
+          <li>SEO basics (titles, descriptions)</li>
+          <li>Social media links</li>
+          <li>Facebook button integration</li>
+          <li>Delivered in 7–14 days</li>
+          <li>3 rounds of revisions</li>
+        </ul>
+        <div class="pricing-cta">
+          <a class="btn btn-filled" href="contact.html" style="width:100%;text-align:center;">Get Started</a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="pricing-note reveal">
+      Not sure which package is right for you?&nbsp;
+      <a href="https://www.facebook.com/profile.php?id=61576289947542" target="_blank" rel="noopener">Message me on Facebook</a>
+      &nbsp;and we'll figure it out together.
+    </p>
+  </section>
+
+  <div class="cta-band">
+    <p class="cta-band-text">Ready to get<br /><em>started today?</em></p>
+    <a class="btn btn-dark" href="contact.html">Contact Me</a>
+  </div>
+
+</main>
+
+<footer>
+  <p class="footer-copy">© 2026 ADWebDesign &nbsp;·&nbsp; Adrian, Michigan &nbsp;·&nbsp; Built with passion</p>
+  <a class="nav-brand" href="index.html" style="font-size:1rem;opacity:0.5;">ADWebDesign</a>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

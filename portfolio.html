@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — ADWebDesign</title>
+  <meta name="description" content="Projects by ADWebDesign — websites built for local businesses in Adrian, Michigan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav id="main-nav" class="scrolled">
+  <a class="nav-brand" href="index.html">ADWebDesign</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html" onclick="closeMobile()">Home</a>
+  <a href="portfolio.html" aria-current="page" onclick="closeMobile()">Portfolio</a>
+  <a href="pricing.html" onclick="closeMobile()">Pricing</a>
+  <a href="contact.html" onclick="closeMobile()">Contact</a>
+</div>
+
+<main>
+
+  <div class="page-header">
+    <p class="section-label reveal">Work</p>
+    <h1 class="section-heading reveal reveal-delay-1">Every project,<br /><em>built with intention.</em></h1>
+  </div>
+
+  <section class="portfolio-section">
+    <div class="portfolio-grid">
+
+      <!-- ── Featured: Luscious Dessertz ───────────────────── -->
+      <div class="project-card featured reveal">
+        <div class="card-img luscious">
+          <div class="card-live-tag">Live</div>
+          <div class="card-img luscious-inner" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:var(--cream);">
+            <div style="text-align:center;padding:2rem;">
+              <h3 style="font-family:var(--serif);font-size:2rem;font-weight:300;color:var(--black);letter-spacing:0.04em;">Luscious Dessertz LLC</h3>
+              <p style="font-family:var(--sans);font-size:0.62rem;font-weight:500;letter-spacing:0.3em;text-transform:uppercase;color:rgba(13,13,13,0.4);margin-top:0.5rem;">Adrian, Michigan</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Dessert Boutique &nbsp;·&nbsp; Local Business</p>
+          <h2 class="card-title">Luscious Dessertz LLC</h2>
+          <p class="card-desc">Cinematic 4-page website for a handcrafted dessert boutique in Adrian, MI. Features custom scroll animations, photo gallery with lightbox, Google Maps embed, and full mobile responsiveness.</p>
+          <div class="card-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive</span>
+            <span class="tag">4 Pages</span>
+          </div>
+          <a class="card-link" href="https://austin-git1.github.io/luscious-dessertz" target="_blank" rel="noopener">
+            View Live Site <span>&nbsp;→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- ── Coming Soon #2 ─────────────────────────────────── -->
+      <div class="project-card reveal reveal-delay-1">
+        <div class="card-img coming" style="background:var(--mid2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.5rem;aspect-ratio:16/10;width:100%;">
+          <div class="coming-num">02</div>
+          <div class="coming-label">Coming Soon</div>
+        </div>
+        <div class="card-body">
+          <p class="card-category">In Development</p>
+          <h2 class="card-title">Project #2</h2>
+          <p class="card-desc">A new project is currently in development. Check back soon for updates.</p>
+          <div class="card-tags"><span class="tag">Coming Soon</span></div>
+        </div>
+      </div>
+
+      <!-- ── Coming Soon #3 ─────────────────────────────────── -->
+      <div class="project-card reveal">
+        <div class="card-img coming" style="background:var(--mid2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.5rem;aspect-ratio:16/10;width:100%;">
+          <div class="coming-num">03</div>
+          <div class="coming-label">Coming Soon</div>
+        </div>
+        <div class="card-body">
+          <p class="card-category">In Development</p>
+          <h2 class="card-title">Project #3</h2>
+          <p class="card-desc">A new project is currently in development. Check back soon for updates.</p>
+          <div class="card-tags"><span class="tag">Coming Soon</span></div>
+        </div>
+      </div>
+
+      <!-- ── Coming Soon #4 ─────────────────────────────────── -->
+      <div class="project-card reveal reveal-delay-1">
+        <div class="card-img coming" style="background:var(--mid2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.5rem;aspect-ratio:16/10;width:100%;">
+          <div class="coming-num">04</div>
+          <div class="coming-label">Coming Soon</div>
+        </div>
+        <div class="card-body">
+          <p class="card-category">In Development</p>
+          <h2 class="card-title">Project #4</h2>
+          <p class="card-desc">A new project is currently in development. Check back soon for updates.</p>
+          <div class="card-tags"><span class="tag">Coming Soon</span></div>
+        </div>
+      </div>
+
+      <!-- ── Coming Soon #5 ─────────────────────────────────── -->
+      <div class="project-card reveal reveal-delay-2">
+        <div class="card-img coming" style="background:var(--mid2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.5rem;aspect-ratio:16/10;width:100%;">
+          <div class="coming-num">05</div>
+          <div class="coming-label">Coming Soon</div>
+        </div>
+        <div class="card-body">
+          <p class="card-category">In Development</p>
+          <h2 class="card-title">Project #5</h2>
+          <p class="card-desc">A new project is currently in development. Check back soon for updates.</p>
+          <div class="card-tags"><span class="tag">Coming Soon</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <p class="cta-band-text">Want a site<br /><em>like this?</em></p>
+    <a class="btn btn-dark" href="contact.html">Get A Quote</a>
+  </div>
+
+</main>
+
+<footer>
+  <p class="footer-copy">© 2026 ADWebDesign &nbsp;·&nbsp; Adrian, Michigan &nbsp;·&nbsp; Built with passion</p>
+  <a class="nav-brand" href="index.html" style="font-size:1rem;opacity:0.5;">ADWebDesign</a>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
